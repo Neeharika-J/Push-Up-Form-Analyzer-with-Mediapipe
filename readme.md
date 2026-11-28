@@ -25,8 +25,8 @@ A computer vision project that analyzes push-up form using **MediaPipe Pose Land
 Clone the repository:
 
 ```bash
-git clone <your-repository-url>
-cd <repository-name>
+git clone https://github.com/Neeharika-J/Push-Up-Form-Analyzer-with-Mediapipe/tree/main
+cd Push-Up-Form-Analyzer-with-Mediapipe
 ```
 
 Install dependencies:
@@ -49,7 +49,7 @@ This project uses the MediaPipe Pose Landmarker model
 ## Project Links
 
 - **Live Demo:** [Streamlit App]([YOUR_STREAMLIT_LINK](https://push-up-form-analyzer-with-mediapipe-gxnqbxemghmj74xwppkdes.streamlit.app/))
-- **Project Blog:** [Read on Medium](YOUR_MEDIUM_BLOG_LINK)
+- **Project Blog:** [Read on Medium]([YOUR_MEDIUM_BLOG_LINK](https://medium.com/@neeharikajugran/everyone-does-push-ups-but-most-dont-actually-do-them-checking-form-with-joint-angles-a4279787e72f?postPublishedType=initial))
 
 ## Future Improvements
 
