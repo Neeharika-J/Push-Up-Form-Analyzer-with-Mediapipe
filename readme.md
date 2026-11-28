@@ -48,8 +48,8 @@ This project uses the MediaPipe Pose Landmarker model
 
 ## Project Links
 
-- **Live Demo:** [Streamlit App]([YOUR_STREAMLIT_LINK](https://push-up-form-analyzer-with-mediapipe-gxnqbxemghmj74xwppkdes.streamlit.app/))
-- **Project Blog:** [Read on Medium]([YOUR_MEDIUM_BLOG_LINK](https://medium.com/@neeharikajugran/everyone-does-push-ups-but-most-dont-actually-do-them-checking-form-with-joint-angles-a4279787e72f?postPublishedType=initial))
+- **Live Demo:** [Streamlit App](https://push-up-form-analyzer-with-mediapipe-gxnqbxemghmj74xwppkdes.streamlit.app/)
+- **Project Blog:** [Read on Medium](https://medium.com/@neeharikajugran/everyone-does-push-ups-but-most-dont-actually-do-them-checking-form-with-joint-angles-a4279787e72f?postPublishedType=initial)
 
 ## Future Improvements
 
