@@ -1,7 +1,7 @@
 streamlit
-opencv-python-headless
 mediapipe==0.10.21
-streamlit-webrtc
-numpy
+opencv-contrib-python==4.11.0.86
+numpy<2
 pandas
 matplotlib
+streamlit-webrtc
