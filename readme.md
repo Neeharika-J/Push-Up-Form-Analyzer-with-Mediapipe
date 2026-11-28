@@ -43,13 +43,12 @@ streamlit run app.py
 
 ## Model
 
-This project uses the MediaPipe Pose Landmarker model:
+This project uses the MediaPipe Pose Landmarker model
 
-[pose_landmarker_full.task](pose_landmarker_full.task)
 
 ## Project Links
 
-- **Live Demo:** [Streamlit App](YOUR_STREAMLIT_LINK)
+- **Live Demo:** [Streamlit App]([YOUR_STREAMLIT_LINK](https://push-up-form-analyzer-with-mediapipe-gxnqbxemghmj74xwppkdes.streamlit.app/))
 - **Project Blog:** [Read on Medium](YOUR_MEDIUM_BLOG_LINK)
 
 ## Future Improvements
