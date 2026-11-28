@@ -5,7 +5,3 @@ streamlit-webrtc
 numpy
 pandas
 matplotlib
-libgl1
-libegl1
-libgles2
-libglib2.0-0
