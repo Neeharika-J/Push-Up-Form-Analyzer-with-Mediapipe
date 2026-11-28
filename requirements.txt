@@ -1,17 +1,7 @@
-
-# Core application
 streamlit
-
-# Computer vision and pose estimation
-opencv-python
+opencv-python-headless
 mediapipe
-
-# Webcam streaming
 streamlit-webrtc
-
-# Data processing
 numpy
 pandas
-
-# Visualization
 matplotlib
